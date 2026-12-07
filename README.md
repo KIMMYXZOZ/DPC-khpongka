@@ -1,4 +1,4 @@
-#----------------------------------------------THIS IS a discovery piscine Cybersecurity of 42Bangkok----------------------------------------------
+#-------------------------------THIS IS a discovery piscine Cybersecurity of 42Bangkok-------------------------------#
 
 Dec 6-8 2026
 
